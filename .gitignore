@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+CustomMTMR/.build_xcode/
+CustomMTMR/DerivedData/
+CustomMTMR/*.xcworkspace/xcuserdata/
+CustomMTMR/MTMR.xcodeproj/xcuserdata/
+*.xcuserstate
+*.swp
+*~
